@@ -1,34 +1,23 @@
-# Hi, I'm Harshil 👋
+![Harshil Shah | Product, Analytics and Automation](./seattle.svg)
 
-I'm a Business & Technology student at the University of Washington (Foster School of Business), majoring in Information Systems & Finance.
+I’m Harshil, an IT intern with the **Seattle Seahawks**. I graduated from the **University of Washington’s Foster School of Business** with a focus on Information Systems and Finance.
 
-I'm interested in:
-- AI and emerging technologies  
-- Cybersecurity and SaaS  
-- Data analysis and business intelligence  
-- Product and go-to-market strategy  
+One of my projects runs around the clock on a TV in our IT office. Another gives my coworkers a new word puzzle to solve every morning.
 
-This GitHub is a space for:
-- SQL and Python practice  
-- Data analysis projects  
-- Coursework and learning experiments  
+## What I’ve built
 
-Always learning, building, and improving.
+**IT service dashboard**  
+I built the dashboard on that TV with JavaScript and the Freshservice API. It shows ticket trends, median response time and bottlenecks. Senior leaders used the same dashboard to brief the team’s owners on IT performance.
 
-Thanks for visiting!
+**Browser-based file toolkit**  
+I built a toolkit that lets employees compress PDFs and edit images directly in their browsers. They can work with sensitive documents without uploading them to a third-party site.
 
+**Support automation**  
+I used Freddy AI in Freshservice to automate ticket summaries and resolution notes. The workflows respond to employees and route unresolved requests to IT staff.
 
-<!--
-**harshil734/harshil734** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tools I use
 
-Here are some ideas to get you started:
+**Data** &nbsp; SQL · MySQL · Python · Tableau · Excel  
+**Web & IT** &nbsp; JavaScript · HTML · CSS · SharePoint · Freshservice
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/harshilshah-uw/)
