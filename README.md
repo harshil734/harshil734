@@ -6,6 +6,10 @@ One of my projects runs around the clock on a TV in our IT office. Another gives
 
 ## Featured projects
 
+**[Seattle Traffic Atlas](https://harshil734.github.io/seattle-traffic-analysis/)** &nbsp; [View source](https://github.com/harshil734/seattle-traffic-analysis) · [Compare years](https://harshil734.github.io/seattle-traffic-analysis/#compare) · [Explore the SQL](https://github.com/harshil734/seattle-traffic-analysis/blob/main/analysis.sql)
+
+I used Python and SQL to map three years of Seattle traffic counts. My 2024 and 2025 samples each covered 481 street segments, but only 50 appeared in both. Switch between the groups in **Compare years** to see how the choice of streets changes the trend.
+
 **[LocalKit · Privacy-first productivity tools](https://harshil734.github.io/privacy-first-toolkit/)** &nbsp; [View source](https://github.com/harshil734/privacy-first-toolkit) · [How privacy works](https://harshil734.github.io/privacy-first-toolkit/#privacy)
 
 I built 12 browser tools for working with PDFs, images, and text. To try one offline, wait for **Ready offline**, disconnect, and reload the page. You can remove photo metadata or merge PDFs without uploading the files.
