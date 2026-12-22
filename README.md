@@ -4,7 +4,13 @@ I’m Harshil, an IT intern with the **Seattle Seahawks**. I graduated from the 
 
 One of my projects runs around the clock on a TV in our IT office. Another gives my coworkers a new word puzzle to solve every morning.
 
-## What I’ve built
+## Featured project
+
+**[Relay · IT Service Analytics](https://harshil734.github.io/it-service-analytics-dashboard/)** &nbsp; [View source](https://github.com/harshil734/it-service-analytics-dashboard) · [Explore the SQL](https://github.com/harshil734/it-service-analytics-dashboard/blob/main/analysis/metrics.sql)
+
+Which support requests miss their deadlines most often? I built Relay to trace a performance metric back to individual tickets. Try the **Hardware response delays** insight, then filter by priority. The demo uses 8,010 synthetic tickets.
+
+## What I’ve built at work
 
 **IT service dashboard**  
 I built the dashboard on that TV with JavaScript and the Freshservice API. It shows ticket trends, median response time and bottlenecks. Senior leaders used the same dashboard to brief the team’s owners on IT performance.
