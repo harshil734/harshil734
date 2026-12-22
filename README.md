@@ -4,7 +4,11 @@ I’m Harshil, an IT intern with the **Seattle Seahawks**. I graduated from the 
 
 One of my projects runs around the clock on a TV in our IT office. Another gives my coworkers a new word puzzle to solve every morning.
 
-## Featured project
+## Featured projects
+
+**[LocalKit · Privacy-first productivity tools](https://harshil734.github.io/privacy-first-toolkit/)** &nbsp; [View source](https://github.com/harshil734/privacy-first-toolkit) · [How privacy works](https://harshil734.github.io/privacy-first-toolkit/#privacy)
+
+I built 12 browser tools for working with PDFs, images, and text. To try one offline, wait for **Ready offline**, disconnect, and reload the page. You can remove photo metadata or merge PDFs without uploading the files.
 
 **[Relay · IT Service Analytics](https://harshil734.github.io/it-service-analytics-dashboard/)** &nbsp; [View source](https://github.com/harshil734/it-service-analytics-dashboard) · [Explore the SQL](https://github.com/harshil734/it-service-analytics-dashboard/blob/main/analysis/metrics.sql)
 
